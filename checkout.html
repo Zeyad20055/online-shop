@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+
+
+  
+    <title>Rede | Online Store</title>
+    <link rel="icon" href="img/icon.png" />
+  </head>
+  <body>
+
+    <div class="cart ">
+<div class="top_cart">
+<h3>Cart Items : <span class="count_item_cart">0</span></h3>
+<span class="close_cart" onclick="open_close_cart()"> <i class="fa-solid fa-circle-xmark"></i></span>
+</div><!-- top_cart -->
+<div class="items_in_cart" id="catr_items">
+
+
+
+
+
+</div><!-- catr_items -->
+<div class="bottom_cart">
+  <div class="totel">
+    <p>subtotal</p>
+    <p class="price-cart_totel">0$</p>
+
+  </div><!-- totel -->
+  <div class="button_cart">
+    <a href="" calss="btn_cart " > Checkout</a>
+    <span class="btn-cart trans_bg btn" onclick="open_close_cart()">Shop More</span>
+  </div>
+</div>
+    </div><!-- cart -->
+    <!-- ------------------cart------------------------------- -->
+    <header>
+      <div class="top-header">
+        <div class="conteniar">
+          <a href="" class="logo"><img src="img/logo.png" alt="" /></a>
+          <form class="search_box">
+            <div class="select_box">
+              <select name="catgory" id="catgory">
+                <option value="AllcCatagoreims">All Catagoreims</option>
+                <option value="electeonics & oigita">
+                  electeonics & oigit
+                </option>
+                <option value="phones & tablet">phones & tablet</option>
+                <option value="fashion & clothings">fashion & clothings</option>
+                <option value="tellvsion & monitor">tellvsion & monito</option>
+                <option value="jewelrt & watches">jewelrt & watche</option>
+                <option value="washing machine">washing machine</option>
+                <option value="toys & moddies">toys & moddies</option>
+              </select>
+            </div>
+            <input
+              type="text"
+              name="search"
+              id="search"
+              placeholder="Search For Products"
+              required
+            />
+            <button type="submit">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </form>
+          <div class="header_icons">
+            <div class="icon">
+              <a href="#">
+                <i class="fa-solid fa-heart"></i>
+                <span class="count count_favourite">0</span>
+              </a>
+            </div>
+            <!-- icon -->
+            <div class="icon" onclick="open_close_cart()">
+              <a href="#">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="count count_item_headr">0</span>
+              </a>
+            </div>
+            <!-- icon -->
+          </div>
+          <!-- header_icons -->
+        </div>
+        <!-- conteniar -->
+      </div>
+      <!-- top-header -->
+      <!-- ------------------------------------------------------------------------------- -->
+      <div class="button_header">
+        <div class="conteniar">
+          <nav class="nav">
+            <span class="open_menue" onclick="open_menue()">     <i class="fa-solid fa-bars"></i> </span>
+            <div class="category_nav">
+              <div class="category_btn" onclick="open_categ_list()">
+                <i class="fa-solid fa-bars"></i>
+                <p>Browse Category</p>
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+              <!-- category_btn -->
+
+              <div class="category_nav_list">
+                <a href=""> Top 10 offers</a>
+                <a href=""> electromics & digite </a>
+                <a href=""> phones & tablet </a>
+                <a href=""> fashion & monitor</a>
+                <a href=""> jewelry & watches </a>
+                <a href=""> toys & mobbies</a>
+              </div>
+              <!-- category_nav_list -->
+              <a href=""> </a>
+            </div>
+            <!-- category_nav -->
+            <ul class="nav_links">
+              <span class="close_menu" onclick="open_menue()"> <i class="fa-solid fa-circle-xmark"></i> </span>
+              <li><a href="index.html" class="active">Home</a></li>
+              <li><a href="">About</a></li>
+              <li><a href="">Accesories</a></li>
+              <li><a href="">Blog</a></li>
+              <li><a href="">Contact</a></li>
+            </ul>
+            <!-- nav_links -->
+          </nav>
+
+          <div class="login_signup btns">
+            <a href="" class="btn">
+              Login <i class="fa-solid fa-arrow-right-to-bracket"></i
+            ></a>
+            <a href="" class="btn">
+              Sign Up<i class="fa-solid fa-user-plus"></i>
+            </a>
+          </div>
+          <!-- login_signup btns -->
+        </div>
+        <!-- conteniar -->
+      </div>
+      <!-- button_header -->
+    </header>
+  <!-- ------------------chckuot------------------------------- -->
+   <section class="checkout">
+    <form id="form_contect"  method="Post" action="https://script.google.com/macros/s/AKfycbyBZRot0Y4J_WArSW9xj7j6krw5YVhk7IpQ_9JQZqHhvRZfTTsyQ0yZme1Ne6jhvnB6/exec">
+      <input type="hidden" id="items" name="items">
+      <input type="hidden" id="totel_price" name="totel price">
+      <input type="hidden" id="content_items" name="content items">
+<div class="conteniar">
+<div class="ordersummary">
+<h1> Order Summary</h1>
+<div class="items" id="checkout_items">
+
+
+
+
+
+</div><!-- items -->
+
+<div class="button_summary">
+
+<div class="shop_table">
+<p> Subtotal : </p>
+<span class="sibtotal_checkout"> $325.55 </span>
+
+</div><!-- shop_table" -->
+
+
+<div class="shop_table">
+<p> Shipping : </p>
+<span class=""> $20.00 </span>
+
+</div><!-- shop_table" -->
+
+
+<div class="shop_table">
+<p> Total : </p>
+<span class="total_checkout"> $325.55 </span>
+
+</div><!-- shop_table" -->
+
+<div class="button_div">
+    <button type="submit" > Placeh Older </button>
+</div>
+
+
+
+</div><!-- "button_summary -->
+
+
+
+
+</div><!-- ordersamore -->
+
+
+
+<div class="input_info">
+<div class="addres">
+<h2>Delivert Address</h2>
+<div class="inputs">
+<label for="  "> Email</label>
+<input type="Email" placeholder=" Enter your email" required name="email">
+
+<label for="  "> Name</label>
+<input type="text" placeholder=" Enter your name" required name="name">
+
+<label for="  "> Address</label>
+<input type="text" placeholder=" Enter your address" required name="Address">
+<label for="  "> Phone</label>
+<input type="number" placeholder=" Enter your phone" required name="Phone">
+
+
+
+
+</div><!-- inputs -->
+</div><!-- addres -->
+<div class="coupon">
+<h2> Coupon Code</h2>
+<div class="inputs">
+<label for=""> Coupon Code </label>
+<input type="text" placeholder=" enter your coupon code">
+
+</div><!-- inputs -->
+<div class="btn_coupon">
+    <button>Apply Coupon </button>
+    
+</div><!-- btn_coupon -->
+</div><!-- coupon -->
+</div><!-- input_info -->
+
+</div><!-- conteniar -->
+    </form>
+
+   </section><!-- checkout -->
+   <!-- ------------------footer------------------------------- -->
+<footer>
+  <div class="conteniar">
+<div class="big_row">
+  <img src="img/white_logo.png" alt="" class="lodo_footer">
+  <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ducimus, animi?</p>
+  <div class="icons_footer">
+<a href=""> <i class="fa-solid fa-phone"></i></a>
+<a href=""> <i class="fa-brands fa-facebook"></i></a>
+<a href=""> <i class="fa-brands fa-instagram"></i></a>
+<a href=""><i class="fa-brands fa-twitter"></i></a>
+  </div><!-- icons_footer -->
+</div><!-- big_row -->
+<div class="row">
+<h4> find it fast</h4>
+<div class="lins"> 
+<a href=""> <i class="fa-solid fa-caret-right"> </i> laptops & computer</a>
+<a href=""> <i class="fa-solid fa-caret-right"> </i> smart phones & tablets</a>
+ <a href=""> <i class="fa-solid fa-caret-right"> </i> tv & audio</a>
+ <a href=""> <i class="fa-solid fa-caret-right"> </i> appliances</a>
+ <a href=""> <i class="fa-solid fa-caret-right"> </i> jewelrt & watches</a>
+</div><!-- lines -->
+</div><!-- row -->
+<div class="row">
+<h4>  quick links</h4>
+<div class="lins"> 
+<a href=""> <i class="fa-solid fa-caret-right"> </i> your account</a>
+<a href=""> <i class="fa-solid fa-caret-right"> </i> returns & exchanges</a>
+ <a href=""> <i class="fa-solid fa-caret-right">  </i> shipping & delivery</a>
+ <a href=""> <i class="fa-solid fa-caret-right"> </i> estimate shipping & taxes</a>
+ <a href=""> <i class="fa-solid fa-caret-right"> </i>  purchase protection</a>
+</div><!-- lines -->
+</div><!-- row -->
+<div class="row">
+<h4> service us</h4>
+<div class="lins"> 
+<a href=""> <i class="fa-solid fa-caret-right"> </i> support center</a>
+<a href=""> <i class="fa-solid fa-caret-right"></i> tere & conditions</a>
+ <a href=""> <i class="fa-solid fa-caret-right"> </i> privacy policy</a>
+ <a href=""> <i class="fa-solid fa-caret-right"> </i> help</a>
+ <a href=""> <i class="fa-solid fa-caret-right"> </i> paqs</a>
+</div><!-- lines -->
+</div><!-- row -->
+  </div><!-- conteniar -->
+  <div class="botton_footer">
+    <div class="conteniar">
+<p>&copy; <span>Reda Story</span> All Rights Reserved</p>
+<div class="pymant_img">
+<img src="img/payment_method.png" alt="">
+</div><!-- pymant_img -->
+    </div><!-- conteniar -->
+  </div><!-- botton_footer -->
+</footer>
+
+
+
+    <script src="js/screbt.js"></script>
+    <script src="js/subment.js"></script>
+
+
+  </body>
+</html>
